@@ -1,4 +1,4 @@
 # Research
 
-## Linux distributions:
+## Linux distributions
 * [for education](http://distrowatch.com/search.php?ostype=Linux&category=Education&origin=All&basedon=All&notbasedon=None&desktop=All&architecture=All&status=Active)
